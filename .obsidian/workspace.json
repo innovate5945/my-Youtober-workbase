@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "f3f2462b36dc297a",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe427e24f3b43242",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e21f068d79077976",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/data-lock-in.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "data-lock-in"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "df8672bee339b126",
+    "type": "split",
+    "children": [
+      {
+        "id": "9c0c4dd83d692813",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee5bc549f429a2e2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "8584db22387c2db1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "8160bc60c8923cce",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "099eb84c87f1f659",
+    "type": "split",
+    "children": [
+      {
+        "id": "2bca8ab6a93fa570",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c0f27ea61104a8cc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/concepts/data-lock-in.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "data-lock-in 의 백링크"
+            }
+          },
+          {
+            "id": "f710993e53700cdd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/concepts/data-lock-in.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "data-lock-in 의 나가는 링크"
+            }
+          },
+          {
+            "id": "25a2c3b57177c6f0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "382a12679553bd4d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "18190ff46602bb88",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/concepts/data-lock-in.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "data-lock-in 의 개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false,
+      "marp-slides:Show Slide Preview": false
+    }
+  },
+  "active": "e21f068d79077976",
+  "lastOpenFiles": [
+    "wiki/log.md",
+    "wiki/concepts/data-lock-in.md",
+    "wiki/sources/industry-analysis.md",
+    "wiki/entities/saas-product.md",
+    "wiki/concepts/mvp-features.md",
+    "wiki/sources/00_PRD_v1.md",
+    "wiki/entities/target-audience.md",
+    "wiki/sources/07_market-segment.md",
+    "raw/11_JTBD 심층리포트 결과.md",
+    "wiki/sources/06_TAM-SAM-SOM.md",
+    "wiki/index.md",
+    "wiki/concepts/tech-stack.md",
+    "wiki/concepts/impulsive-trading.md",
+    "wiki/analyses/cross-validation.md",
+    "llm-wiki.md",
+    "llm-wiki.ko.md",
+    "raw/7_MarketSegment.md",
+    "raw/1_Porter's 5 forces.md",
+    "raw/10_AOS.md",
+    "wiki/entities/personas/park-sungjin.md",
+    "wiki/entities/personas/kim-minsu.md",
+    "wiki/concepts/frameworks/aos-opportunity-score.md",
+    "wiki/sources/11_JTBD-report.md",
+    "wiki/sources/10_AOS.md",
+    "wiki/sources/09_customer-journey-map.md",
+    "wiki/sources/05_problem-definition.md",
+    "wiki/entities/personas",
+    "wiki/concepts/frameworks",
+    "wiki/analyses"
+  ]
+}
